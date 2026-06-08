@@ -1,0 +1,7 @@
+<Files "app.css">
+    Require all granted
+</Files>
+
+<FilesMatch "\.php$">
+    Require all denied
+</FilesMatch>
